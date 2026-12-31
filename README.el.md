@@ -4,13 +4,9 @@
 
 Όχημα εδάφους AI για το **DCS World 2.9**: το M1117 Guardian με την επιχειρησιακή παραλλαγή του Ελληνικού Στρατού, και με σκέτη βαφή ερήμου για τις άλλες χώρες.
 
-![M1117 με ελληνική παραλλαγή](images/hellenic_army.jpg)
+<img width="2560" height="1440" alt="DCS 2026-12-31 18-37-21_2" src="https://github.com/user-attachments/assets/3e60628a-d09f-48c1-88d0-ed79f8992632" />
 
-| | |
-|---|---|
-| ![Βαφή ερήμου](images/desert_tan.jpg) | ![Πυροβολητής MG3](images/mg3_gunner.jpg) |
-
-*Οι εικόνες είναι από το μοντέλο, όχι μέσα από το παιχνίδι.*
+<img width="2560" height="1440" alt="DCS 2026-12-31 18-38-55_7" src="https://github.com/user-attachments/assets/47bbfbc0-d8c4-4a09-9695-fd70152c6944" />
 
 ## Κατέβασμα και εγκατάσταση
 
