@@ -57,5 +57,3 @@ For other countries choose *Desert tan* in the Livery field, otherwise the vehic
 See [CREDITS.md](CREDITS.md).
 
 Unofficial mod, not made or supported by Eagle Dynamics.
-
-MH-MJ7FXZK
