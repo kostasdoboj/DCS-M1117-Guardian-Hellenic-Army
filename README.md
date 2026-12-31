@@ -4,13 +4,11 @@
 
 AI ground vehicle for **DCS World 2.9**: the M1117 Guardian armoured security vehicle in Hellenic Army service camouflage, with a plain desert scheme for other countries.
 
-![M1117 in Hellenic Army camouflage](images/hellenic_army.jpg)
+<img width="2560" height="1440" alt="DCS 2026-12-31 18-37-21_2" src="https://github.com/user-attachments/assets/3e60628a-d09f-48c1-88d0-ed79f8992632" />
 
 | | |
 |---|---|
-| ![Desert scheme](images/desert_tan.jpg) | ![Turret](images/turret.jpg) |
-
-*Pictures are renders of the model, not game screenshots.*
+| ![Uploading DCS 2026-12-31 18-38-55_7.png…]()|
 
 ## Download and install
 
