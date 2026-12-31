@@ -19,6 +19,10 @@ AI ground vehicle for **DCS World 2.9**: the M1117 Guardian armoured security ve
 
 To remove the mod, delete the folder `M1117_GR`.
 
+<p align="center">
+  <a href="https://modhangar.com/mods/m1117-guardian-hellenic-army-ai-vehicle//"><img src="https://modhangar.com/insignia/modhangar-en.png" alt="DCS Radio Menu Builder on Modhangar" /></a>
+</p>
+
 ## Weapons
 
 The AI chooses the weapon by itself.
