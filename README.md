@@ -8,7 +8,7 @@ AI ground vehicle for **DCS World 2.9**: the M1117 Guardian armoured security ve
 
 | | |
 |---|---|
-| ![Uploading DCS 2026-12-31 18-38-55_7.png…]()|
+|![Uploading DCS 2026-12-31 18-38-55_7.png…]()|
 
 ## Download and install
 
