@@ -1,7 +1,7 @@
 # License
 
 M1117 Guardian – Hellenic Army (DCS World mod)
-Copyright (c) 2026 
+Copyright (c) 2026 kostasdoboj
 
 This mod is licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
 https://creativecommons.org/licenses/by-nc/4.0/
